@@ -1,0 +1,15 @@
+{
+  "name": "logic-gates-simulator",
+  "version": "1.0.0",
+  "description": "Logic Gates Simulator (AND, OR, NOT) - Digital Logic project",
+  "private": true,
+  "scripts": {
+    "start": "http-server . -p 5173 -c-1 -o"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.0.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
