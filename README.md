@@ -4,15 +4,6 @@ Build digital circuits with **AND**, **OR** and **NOT** gates, connect them with
 
 Related course topic: Digital Logic
 
-## Team
-
-| # | Name | ID |
-|---|------|----|
-| 1 | Amr Emad Sabry | 26030011 |
-| 2 | Abd Alrahman Sherif | 26030119 |
-| 3 | Abd-Allah Salah Mohamed | 26030224 |
-| 4 | Abd Alrahman Osama | 26030105 |
-| 5 | Sophe hany sophe | 26030033 |
 
 ## Run it (Windows)
 
