@@ -2,7 +2,7 @@
 
 Build digital circuits with **AND**, **OR** and **NOT** gates, connect them with wires, flip the input switches and watch the outputs change instantly. Made with plain HTML, CSS and JavaScript (SVG), so there is nothing to install.
 
-Related course topic: Digital Logic
+Related course topic: Digital Logicc
 
 
 ## Run it (Windows)
